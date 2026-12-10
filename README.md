@@ -89,10 +89,16 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Thadsha98&commits_year=2026&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Thadsha98&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=Thadsha98&commits_year=2026&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Thadsha98&layout=compact&theme=tokyonight&hide_border=true&card_width=450" alt="Most used languages" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Thadsha98&theme=tokyonight&hide_border=true" alt="GitHub streak" />
