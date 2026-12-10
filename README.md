@@ -110,8 +110,7 @@
 
 <p align="left">
   <a href="https://github.com/Thadsha98"><img src="https://img.shields.io/badge/GitHub-Thadsha98-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Add your LinkedIn URL below and remove the comment markers -->
-  <!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
+  <a href="https://www.linkedin.com/in/thadshajini-rajakulasingam/"><img src="https://img.shields.io/badge/LinkedIn-Thadshajini%20Rajakulasingam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center"><i>⭐ Thanks for visiting my profile!</i></p>
